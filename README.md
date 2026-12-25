@@ -37,11 +37,9 @@ expect, key takeaways, key terms and further reading.
 │   │   ├── test.vcf                 Subset of the 1000 Genomes Project Phase 3 VCF (GRCh37)
 │   │   ├── test_small.vcf           Smaller subset for quick exploration
 │   │   └── VCFv4.2.pdf              The VCF v4.2 file format specification
-│   └── Assignments/                 Student presentations
 │
 ├── Day_03/                          p-values and Multiple Testing
 │   ├── Lecture 03.pptx
-│   └── Assignment/                  Assignment: download and work with the HBB sequence from NCBI
 │
 ├── Day_04/                          Genome-Wide Association Studies
 │   ├── Lecture 04.pptx
