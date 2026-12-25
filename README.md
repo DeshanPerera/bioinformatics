@@ -14,7 +14,7 @@ of severe malaria.
 | 1 | **Introduction to Bioinformatics** | What bioinformatics is; sequencing data (A, T, G, C), how it is generated and stored; public resources and databases; the computational toolkit | [Slides](Day_01/Lecture%2001.pptx)  |
 | 2 | **Sequences, Genes and Variants** | DNA strands and the reverse complement; exons, introns, ORFs and translation; the FASTA format; sequence alignment and BLAST; variants and the VCF format; the 1000 Genomes Project | [Slides](Day_02/Lecture%2002.pptx)  |
 | 3 | **p-values and Multiple Testing** | Null hypotheses; one- and two-sided p-values; false positives and false negatives; multiple testing; Bonferroni and Benjamini–Hochberg (FDR); introduction to R and RStudio | [Slides](Day_03/Lecture%2003.pptx)  |
-| 4 | **Genome-Wide Association Studies** | What a GWAS is and what it is used for; the five inputs (genotype, phenotype, map, kinship, covariates); GLM, MLM and FarmCPU; genome-wide significance and FDR; Manhattan and regional plots | [Slides](Day_04/Lecture%2004.pptx)  · [Exercise](#hands-on-exercise-a-gwas-of-severe-malaria-day-4) |
+| 4 | **Genome-Wide Association Studies** | What a GWAS is and what it is used for; the five inputs (genotype, phenotype, map, kinship, covariates); GLM, MLM and FarmCPU; genome-wide significance and FDR; Manhattan and regional plots | [Slides](Day_04/Lecture%2004.pptx) |
 | 5 | **AI in Biology and Bioinformatics** | AI, machine learning and large language models; general AI assistants; specialised biological AI (e.g. Biomni, AlphaFold); AI agents and retrieval-augmented generation; hallucinations, bias and responsible use | [Slides](Day_05/Lecture_05.pptx) |
 
 Each outline (Word and PDF) gives students a short, readable overview of the lecture: learning objectives, what to
@@ -43,7 +43,7 @@ expect, key takeaways, key terms and further reading.
 │
 ├── Day_04/                          Genome-Wide Association Studies
 │   ├── Lecture 04.pptx
-│   ├── excercise/                   Hands-on GWAS (simulated data + R script)
+│   ├── exercise/                   Hands-on GWAS (simulated data + R script)
 │   └── results/                     Example output from the exercise
 │
 └── Day_05/                          AI in Biology and Bioinformatics
