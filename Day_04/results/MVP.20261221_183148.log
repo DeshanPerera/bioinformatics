@@ -1,0 +1,13 @@
+Preparing data for MVP...
+Reading file...
+inds: 1000	markers: 5045
+Loading genotype at a step of 10000...
+Preparation for GENOTYPE data is done within 0s 
+1000 common individuals between phenotype and genotype. 
+Preparation for PHENOTYPE data is Done within 0s 
+Computing GRM for 1000 individuals using 5045 markers with a step of 10000 
+Deriving relationship matrix successfully 
+Eigen Decomposition on GRM 
+Deriving PCs successfully 
+Preparation for PC matrix is done! 
+MVP data prepration accomplished successfully!

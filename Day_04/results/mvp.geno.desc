@@ -1,0 +1,5 @@
+new("big.matrix.descriptor", description = list(sharedType = "FileBacked", 
+    filename = "mvp.geno.bin", dirname = "C:/Users/desh0/OneDrive - Stanford/guest_Lectures_usj/Day_04//results/", 
+    totalRows = 1000L, totalCols = 5045L, rowOffset = c(0, 1000
+    ), colOffset = c(0, 5045), nrow = 1000, ncol = 5045, rowNames = NULL, 
+    colNames = NULL, type = "char", separated = FALSE))
