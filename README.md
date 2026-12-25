@@ -28,7 +28,7 @@ expect, key takeaways, key terms and further reading.
 .
 ├── Day_01/                          Introduction to Bioinformatics
 │   ├── Lecture 01.pptx
-│   ├── 3WTG.pdb                     Crystal structure of emu haemoglobin (Protein Data Bank)
+│   ├── 3WTG.pdb                     Crystal structure of haemoglobin (Protein Data Bank)
 │   └── HBB_Protein/                 HBB protein and mRNA sequences downloaded with NCBI Datasets
 │
 ├── Day_02/                          Sequences, Genes and Variants
